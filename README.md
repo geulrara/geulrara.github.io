@@ -76,7 +76,7 @@
 
 필요 조건: Node.js
 
-VS Code에서 **Tasks: Run Task → Portfolio browser preview**를 실행하면 `http://127.0.0.1:4173`에서 미리보기를 시작합니다. 별도의 스타일 빌드나 패키지 설치는 필요하지 않습니다.
+VS Code에서 **Tasks: Run Task → Portfolio browser preview**를 실행하면 `http://127.0.0.1:3002`에서 미리보기를 시작합니다. 별도의 스타일 빌드나 패키지 설치는 필요하지 않습니다.
 
 ## 배포
 
